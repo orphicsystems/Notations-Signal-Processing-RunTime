@@ -2,6 +2,14 @@
 
 Part of Notation Systems' computational instrumentation and evidence infrastructure.
 
+## Notation Systems and this instrument
+
+**Notation Systems develops evidence-backed industrial intelligence and computational instrumentation, connecting domain expertise and observations to bounded, inspectable work.** Its domains remain **PAYLOAD** (physical operations, facilities, materials and logistics, including Caravan), **LANDSHARK** (land/site and spatial constraints), and **TRADEWIND** (contracts, prices and exposure). PayloadOS/ESM govern industrial evidence/state; Dossier Services packages scoped service outputs.
+
+STFE owns **declared telemetry-window features and their uncertainty/causality contract**. [Notations Systems Terminal (NET)](https://github.com/giasonpooni/Notations-Systems-Terminal) coordinates typed investigations without absorbing this operator. NET / `net` / `ciw`, `STFE_CIW_REPO` and operation identities remain intact. Broader filtering, spectral analysis and DSP are extension targets, not capabilities added to the window-mean implementation by this README.
+
+The intended expertise-amplification path is **expert input → reviewed specification → bounded execution → observations and checks → authorized integration/release**. Manufacturing, robotics, materials, GIS/remote sensing, DSP and analytics are workload families, not completed adapters. Cartesian Graphics is the firm's games/graphics/physics/simulation label; 1792 is a reference workload, not a qualified telemetry source. Raw observations, derived features, operation, execution and verification remain distinct. General capture and dependency-aware rebuilding remain targets; logical containers are not OS security sandboxes. Existing causality, covariance and licensing limits remain unchanged. Evaluate accepted useful work alongside human effort, cost, rework and domain-specific validation.
+
 [Stack map](https://github.com/giasonpooni/Notations-Engineering-Terminal/blob/main/docs/STACK.md) · [Contract](docs/CONTRACT.md) · [Stack role](docs/STACK_ROLE.md) · [Validation](docs/IMPLEMENTATION_PLAN.md)
 
 ## Implemented scope
