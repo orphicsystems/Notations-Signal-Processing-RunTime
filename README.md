@@ -1,16 +1,18 @@
-# Streaming Telemetry Feature Extraction
+# Notations Signal Processing
 
-Part of Notation Systems' computational instrumentation and evidence infrastructure.
+**Compute a declared telemetry-window mean while preserving causal support, uncertainty and source references.**
+
+[Implemented scope](#implemented-scope) · [Numerical contract](#numerical-contract) · [Research profile](#research-profile)
 
 ## Notation Systems and this instrument
 
-**Notation Systems develops evidence-backed industrial intelligence and computational instrumentation, connecting domain expertise and observations to bounded, inspectable work.** Its domains remain **PAYLOAD** (physical operations, facilities, materials and logistics, including Caravan), **LANDSHARK** (land/site and spatial constraints), and **TRADEWIND** (contracts, prices and exposure). PayloadOS/ESM govern industrial evidence/state; Dossier Services packages scoped service outputs.
+**Notation Systems — Frontier Tooling and Instrumentation for Digital Futures.** This repository provides the STFE window-feature reference. [Notations Systems Terminal](https://github.com/giasonpooni/Notations-Systems-Terminal) composes supported investigations without absorbing its numerical or causality contract.
 
-STFE owns **declared telemetry-window features and their uncertainty/causality contract**. [Notations Systems Terminal (NET)](https://github.com/giasonpooni/Notations-Systems-Terminal) coordinates typed investigations without absorbing this operator. NET / `net` / `ciw`, `STFE_CIW_REPO` and operation identities remain intact. Broader filtering, spectral analysis and DSP are extension targets, not capabilities added to the window-mean implementation by this README.
+**The broader project name is a direction, not an FFT, spectral anomaly detector or C++/CUDA implementation claim.** The current executable here is Python. The bounded native FIR work lives separately in [NET #71](https://github.com/giasonpooni/Notations-Systems-Terminal/pull/71) and [Compute Runtime #11](https://github.com/giasonpooni/Notations-Compute-Runtime/pull/11); those branches are not merged by this documentation.
 
-The intended expertise-amplification path is **expert input → reviewed specification → bounded execution → observations and checks → authorized integration/release**. Manufacturing, robotics, materials, GIS/remote sensing, DSP and analytics are workload families, not completed adapters. Cartesian Graphics is the firm's games/graphics/physics/simulation label; 1792 is a reference workload, not a qualified telemetry source. Raw observations, derived features, operation, execution and verification remain distinct. General capture and dependency-aware rebuilding remain targets; logical containers are not OS security sandboxes. Existing causality, covariance and licensing limits remain unchanged. Evaluate accepted useful work alongside human effort, cost, rework and domain-specific validation.
+STFE / `stfe`, `STFE_CIW_REPO`, operation identities and historical pins remain intact. Operational products and Cartesian Graphics' creative/IP workloads retain separate authority. [Organization profile](https://github.com/giasonpooni/Notations-Systems-Terminal/blob/b41b84922d4963a9206202029afd1e78b9451f9c/PUBLIC_POSITIONING.md).
 
-[Stack map](https://github.com/giasonpooni/Notations-Engineering-Terminal/blob/main/docs/STACK.md) · [Contract](docs/CONTRACT.md) · [Stack role](docs/STACK_ROLE.md) · [Validation](docs/IMPLEMENTATION_PLAN.md)
+[Stack map](https://github.com/giasonpooni/Notations-Systems-Terminal/blob/main/docs/STACK.md) · [Contract](docs/CONTRACT.md) · [Stack role](docs/STACK_ROLE.md) · [Validation](docs/IMPLEMENTATION_PLAN.md)
 
 ## Implemented scope
 
@@ -55,7 +57,7 @@ flowchart TD
 Malformed or unsupported declarations also refuse. Success establishes the
 bounded calculation, not source authenticity, calibration validity or an
 independent verification. See [causality and identity diagrams](docs/STACK_ROLE.md#causality-and-identity-diagrams)
-and [Diagram atlas](https://github.com/giasonpooni/Notations-Engineering-Terminal/blob/main/docs/DIAGRAMS.md).
+and [Diagram atlas](https://github.com/giasonpooni/Notations-Systems-Terminal/blob/main/docs/DIAGRAMS.md).
 
 ## Numerical contract
 
@@ -90,10 +92,11 @@ python -m pytest -q
 ```
 
 The hosted test workflow pins the external SET checker and CIW inspector.
-**Notations Engineering Terminal** is the current workbench title; `ciw` and
-`STFE_CIW_REPO` retain their existing runtime/configuration identities. CIW owns
-any composed replay session. An accepted exchange projection alone does not
-prove source authenticity, numerical execution, physical validity or ESM admission.
+**Notations Systems Terminal** is the workbench title; `ciw` and
+`STFE_CIW_REPO` retain their existing runtime/configuration identities. The older
+checkout title in the example remains a path placeholder, not a new dependency.
+CIW owns any composed replay session. An accepted exchange projection alone does
+not prove source authenticity, numerical execution, physical validity or ESM admission.
 
 ## Stack responsibility
 
@@ -101,14 +104,22 @@ prove source authenticity, numerical execution, physical validity or ESM admissi
 | --- | --- |
 | PPDA / RCI | Source capture, retained observation bytes, lineage and calibration claims |
 | STFE | Declared window mean and propagated feature uncertainty |
-| [Geometric State Inference Engine](https://github.com/giasonpooni/Geometric-State-Inference-Engine) | Separate state estimation and fusion |
+| [State Inference Engine](https://github.com/giasonpooni/Notations-State-Inference-Engine) | Separate state estimation and fusion |
 | GTE / CBSR | Geometry / declared-constraint reconciliation |
 | SET | Exchange eligibility and separately implemented evaluation checks |
-| [Notations Engineering Terminal (CIW)](https://github.com/giasonpooni/Notations-Engineering-Terminal) / SCR | Replay composition / declared execution records |
+| [Notations Systems Terminal (CIW)](https://github.com/giasonpooni/Notations-Systems-Terminal) / SCR | Replay composition / declared execution records |
 | ESM | Governed evidence admission and release |
 
 The three geometry scaffolds are not dependencies. Public code contains reusable operations, contracts and synthetic fixtures; customer data, calibration profiles, deployment policy and internal planning do not belong here.
 
+## Research profile
+
+**Question:** what does a feature calculation need to retain so that downstream use respects time, uncertainty and source identity? The bounded mean offers a small, explicit specimen before broader filtering or spectral work is added.
+
+Test known versus unknown covariance, cross-correlation, causal cutoffs, malformed grids and reference agreement. A feature is not automatically a sufficient statistic for every later question; evaluate reductions against a declared task. Performance measurements should include validation, serialization and transfer, not only arithmetic.
+
+The programme can later compare qualified Python/Julia/Rust/C++ or CUDA providers without equating language choice with precision or acceleration. This README installs no such providers or automatic telemetry. [Research protocol](https://github.com/giasonpooni/Notations-Systems-Terminal/blob/b41b84922d4963a9206202029afd1e78b9451f9c/RESEARCH_PROGRAMME.md).
+
 ## Identity and license
 
-Historical repository names were `Telemetric-State-Stream-Filter` and `Stream-State-Telemetry-Filter`; renaming does not mint observation or execution identities. Current material is distributed under [MPL-2.0](LICENSE). Earlier revisions distributed under AGPL-3.0 retain their original terms.
+The current repository is `Notations-Signal-Processing-RunTime`. Historical names include `Streaming-Telemetry-Feature-Extraction`, `Telemetric-State-Stream-Filter` and `Stream-State-Telemetry-Filter`; renaming does not mint observation or execution identities. Current material is distributed under [MPL-2.0](LICENSE). Earlier revisions distributed under AGPL-3.0 retain their original terms. This documentation changes no implementation, dependencies, tests or release status and reports no new qualification.
