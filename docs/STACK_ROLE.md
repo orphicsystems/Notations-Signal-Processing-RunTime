@@ -8,7 +8,7 @@ The implemented operation maps a bounded scalar telemetry window to an arithmeti
 | Declared scalar window mean | STFE |
 | Clock mapping and calibration applicability | Referenced mapping/calibration owner; not inferred by STFE |
 | Geometry and coordinate transformations | GTE or another declared geometry operation |
-| Latent-state estimation and fusion | [Geometric State Inference Engine](https://github.com/giasonpooni/Geometric-State-Inference-Engine) or a domain estimator |
+| Latent-state estimation and fusion | [Geometric State Inference Engine](https://github.com/atomtrapping/Notations-State-Inference-Engine) or a domain estimator |
 | Declared-constraint reconciliation | CBSR |
 | Exchange eligibility and separately implemented evaluation | SET |
 | Session composition, provider pins and replay inspection | CIW |
@@ -68,7 +68,7 @@ execution declaration is caller-supplied rather than an SCR commitment;
 `nominal_under_declared_grid` is not physical validity. No verification
 artifact is minted, and no evidence admission follows from a result hash.
 Sources: [`stfe/window.py`](../stfe/window.py) and
-[the executable contract](CONTRACT.md). [Diagram atlas](https://github.com/giasonpooni/Computational-Instrumentation-Workbench/blob/main/docs/DIAGRAMS.md).
+[the executable contract](CONTRACT.md). [Diagram atlas](https://github.com/atomtrapping/Notations-Systems-Terminal/blob/main/docs/DIAGRAMS.md).
 
 ## Implemented interoperability
 

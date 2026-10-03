@@ -2,7 +2,7 @@
 
 Part of Notation Systems Inc's computational instrumentation and evidence infrastructure.
 
-[Stack map](https://github.com/giasonpooni/Notations-Engineering-Terminal/blob/main/docs/STACK.md) · [Contract](docs/CONTRACT.md) · [Stack role](docs/STACK_ROLE.md) · [Validation](docs/IMPLEMENTATION_PLAN.md)
+[Stack map](https://github.com/atomtrapping/Notations-Systems-Terminal/blob/main/docs/STACK.md) · [Contract](docs/CONTRACT.md) · [Stack role](docs/STACK_ROLE.md) · [Validation](docs/IMPLEMENTATION_PLAN.md)
 
 ## Organization
 
@@ -61,7 +61,7 @@ flowchart TD
 Malformed or unsupported declarations also refuse. Success establishes the
 bounded calculation, not source authenticity, calibration validity or an
 independent verification. See [causality and identity diagrams](docs/STACK_ROLE.md#causality-and-identity-diagrams)
-and [Diagram atlas](https://github.com/giasonpooni/Notations-Engineering-Terminal/blob/main/docs/DIAGRAMS.md).
+and [Diagram atlas](https://github.com/atomtrapping/Notations-Systems-Terminal/blob/main/docs/DIAGRAMS.md).
 
 ## Numerical contract
 
@@ -107,10 +107,10 @@ prove source authenticity, numerical execution, physical validity or ESM admissi
 | --- | --- |
 | PPDA / RCI | Source capture, retained observation bytes, lineage and calibration claims |
 | STFE | Declared window mean and propagated feature uncertainty |
-| [Geometric State Inference Engine](https://github.com/giasonpooni/Geometric-State-Inference-Engine) | Separate state estimation and fusion |
+| [Geometric State Inference Engine](https://github.com/atomtrapping/Notations-State-Inference-Engine) | Separate state estimation and fusion |
 | GTE / CBSR | Geometry / declared-constraint reconciliation |
 | SET | Exchange eligibility and separately implemented evaluation checks |
-| [Notations Engineering Terminal (CIW)](https://github.com/giasonpooni/Notations-Engineering-Terminal) / SCR | Replay composition / declared execution records |
+| [Notations Engineering Terminal (CIW)](https://github.com/atomtrapping/Notations-Systems-Terminal) / SCR | Replay composition / declared execution records |
 | ESM | Governed evidence admission and release |
 
 The three geometry scaffolds are not dependencies. Public code contains reusable operations, contracts and synthetic fixtures; customer data, calibration profiles, deployment policy and internal planning do not belong here.
