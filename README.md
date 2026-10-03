@@ -4,15 +4,29 @@
 
 [Implemented scope](#implemented-scope) · [Numerical contract](#numerical-contract) · [Research profile](#research-profile)
 
-## Notation Systems and this instrument
+## Organization
 
-**Notation Systems — Frontier Tooling and Instrumentation for Digital Futures.** This repository provides the STFE window-feature reference. [Notations Systems Terminal](https://github.com/giasonpooni/Notations-Systems-Terminal) composes supported investigations without absorbing its numerical or causality contract.
+**Notation Systems Inc** is the parent organization: a scientific computing and systems engineering company developing computational instruments, software and interactive environments for understanding and building physical and virtual systems.
 
-**The broader project name is a direction, not an FFT, spectral anomaly detector or C++/CUDA implementation claim.** The current executable here is Python. The bounded native FIR work lives separately in [NET #71](https://github.com/giasonpooni/Notations-Systems-Terminal/pull/71) and [Compute Runtime #11](https://github.com/giasonpooni/Notations-Compute-Runtime/pull/11); those branches are not merged by this documentation.
+The company's development direction connects measurement, state estimation and sensor fusion, scientific modelling, simulation and execution, from materials and machines to interactive worlds.
 
-STFE / `stfe`, `STFE_CIW_REPO`, operation identities and historical pins remain intact. Operational products and Cartesian Graphics' creative/IP workloads retain separate authority. [Organization profile](https://github.com/giasonpooni/Notations-Systems-Terminal/blob/b41b84922d4963a9206202029afd1e78b9451f9c/PUBLIC_POSITIONING.md).
+| Division | Focus |
+| --- | --- |
+| **Notations Gaming** | Games, graphics, world building, interactive environments and gameplay simulation. |
+| **Notations Manufacturing** | Design, machinery integration, process development, fabrication and production systems. |
+| **Notations Laboratories** | Research and experimental validation in scientific computing, measurement, physics and chemistry modelling, materials and simulation. |
 
-[Stack map](https://github.com/giasonpooni/Notations-Systems-Terminal/blob/main/docs/STACK.md) · [Contract](docs/CONTRACT.md) · [Stack role](docs/STACK_ROLE.md) · [Validation](docs/IMPLEMENTATION_PLAN.md)
+**Repository role:** Streaming Telemetry Feature Extraction contributes a bounded scalar window mean with source, causal support and full covariance retention to **Notations Laboratories**. It supplies one measurement processing step for broader state estimation and sensor fusion development; live acquisition and additional signal processing engines remain separate work.
+
+## Instrument role
+
+**Notation Systems — Frontier Tooling and Instrumentation for Digital Futures.** This repository provides the STFE window-feature reference. [Notations Systems Terminal](https://github.com/atomtrapping/Notations-Systems-Terminal) composes supported investigations without absorbing its numerical or causality contract.
+
+**The broader project name is a direction, not an FFT, spectral anomaly detector or C++/CUDA implementation claim.** The current executable here is Python. The bounded native FIR work lives separately in [NET #71](https://github.com/atomtrapping/Notations-Systems-Terminal/pull/71) and [Compute Runtime #11](https://github.com/atomtrapping/Notations-Compute-Runtime/pull/11); those branches are not merged by this documentation.
+
+STFE / `stfe`, `STFE_CIW_REPO`, operation identities and historical pins remain intact. Operational products and Notations Gaming' creative/IP workloads retain separate authority. [Current organization](#organization).
+
+[Stack map](https://github.com/atomtrapping/Notations-Systems-Terminal/blob/main/docs/STACK.md) · [Contract](docs/CONTRACT.md) · [Stack role](docs/STACK_ROLE.md) · [Validation](docs/IMPLEMENTATION_PLAN.md)
 
 ## Implemented scope
 
@@ -57,7 +71,7 @@ flowchart TD
 Malformed or unsupported declarations also refuse. Success establishes the
 bounded calculation, not source authenticity, calibration validity or an
 independent verification. See [causality and identity diagrams](docs/STACK_ROLE.md#causality-and-identity-diagrams)
-and [Diagram atlas](https://github.com/giasonpooni/Notations-Systems-Terminal/blob/main/docs/DIAGRAMS.md).
+and [Diagram atlas](https://github.com/atomtrapping/Notations-Systems-Terminal/blob/main/docs/DIAGRAMS.md).
 
 ## Numerical contract
 
@@ -104,10 +118,10 @@ not prove source authenticity, numerical execution, physical validity or ESM adm
 | --- | --- |
 | PPDA / RCI | Source capture, retained observation bytes, lineage and calibration claims |
 | STFE | Declared window mean and propagated feature uncertainty |
-| [State Inference Engine](https://github.com/giasonpooni/Notations-State-Inference-Engine) | Separate state estimation and fusion |
+| [State Inference Engine](https://github.com/atomtrapping/Notations-State-Inference-Engine) | Separate state estimation and fusion |
 | GTE / CBSR | Geometry / declared-constraint reconciliation |
 | SET | Exchange eligibility and separately implemented evaluation checks |
-| [Notations Systems Terminal (CIW)](https://github.com/giasonpooni/Notations-Systems-Terminal) / SCR | Replay composition / declared execution records |
+| [Notations Systems Terminal (CIW)](https://github.com/atomtrapping/Notations-Systems-Terminal) / SCR | Replay composition / declared execution records |
 | ESM | Governed evidence admission and release |
 
 The three geometry scaffolds are not dependencies. Public code contains reusable operations, contracts and synthetic fixtures; customer data, calibration profiles, deployment policy and internal planning do not belong here.
@@ -118,7 +132,7 @@ The three geometry scaffolds are not dependencies. Public code contains reusable
 
 Test known versus unknown covariance, cross-correlation, causal cutoffs, malformed grids and reference agreement. A feature is not automatically a sufficient statistic for every later question; evaluate reductions against a declared task. Performance measurements should include validation, serialization and transfer, not only arithmetic.
 
-The programme can later compare qualified Python/Julia/Rust/C++ or CUDA providers without equating language choice with precision or acceleration. This README installs no such providers or automatic telemetry. [Research protocol](https://github.com/giasonpooni/Notations-Systems-Terminal/blob/b41b84922d4963a9206202029afd1e78b9451f9c/RESEARCH_PROGRAMME.md).
+The programme can later compare qualified Python/Julia/Rust/C++ or CUDA providers without equating language choice with precision or acceleration. This README installs no such providers or automatic telemetry. [Historical research protocol](https://github.com/atomtrapping/Notations-Systems-Terminal/blob/b41b84922d4963a9206202029afd1e78b9451f9c/RESEARCH_PROGRAMME.md).
 
 ## Identity and license
 
