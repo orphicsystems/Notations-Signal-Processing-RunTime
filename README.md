@@ -1,8 +1,8 @@
-# Streaming Telemetry Feature Extraction
+# Notations Signal Processing
 
-Part of Notation Systems Inc's computational instrumentation and evidence infrastructure.
+**Compute a declared telemetry-window mean while preserving causal support, uncertainty and source references.**
 
-[Stack map](https://github.com/atomtrapping/Notations-Systems-Terminal/blob/main/docs/STACK.md) · [Contract](docs/CONTRACT.md) · [Stack role](docs/STACK_ROLE.md) · [Validation](docs/IMPLEMENTATION_PLAN.md)
+[Implemented scope](#implemented-scope) · [Numerical contract](#numerical-contract) · [Research profile](#research-profile)
 
 ## Organization
 
@@ -17,6 +17,16 @@ The company's development direction connects measurement, state estimation and s
 | **Notations Laboratories** | Research and experimental validation in scientific computing, measurement, physics and chemistry modelling, materials and simulation. |
 
 **Repository role:** Streaming Telemetry Feature Extraction contributes a bounded scalar window mean with source, causal support and full covariance retention to **Notations Laboratories**. It supplies one measurement processing step for broader state estimation and sensor fusion development; live acquisition and additional signal processing engines remain separate work.
+
+## Instrument role
+
+**Notation Systems — Frontier Tooling and Instrumentation for Digital Futures.** This repository provides the STFE window-feature reference. [Notations Systems Terminal](https://github.com/atomtrapping/Notations-Systems-Terminal) composes supported investigations without absorbing its numerical or causality contract.
+
+**The broader project name is a direction, not an FFT, spectral anomaly detector or C++/CUDA implementation claim.** The current executable here is Python. The bounded native FIR work lives separately in [NET #71](https://github.com/atomtrapping/Notations-Systems-Terminal/pull/71) and [Compute Runtime #11](https://github.com/atomtrapping/Notations-Compute-Runtime/pull/11); those branches are not merged by this documentation.
+
+STFE / `stfe`, `STFE_CIW_REPO`, operation identities and historical pins remain intact. Operational products and Notations Gaming' creative/IP workloads retain separate authority. [Current organization](#organization).
+
+[Stack map](https://github.com/atomtrapping/Notations-Systems-Terminal/blob/main/docs/STACK.md) · [Contract](docs/CONTRACT.md) · [Stack role](docs/STACK_ROLE.md) · [Validation](docs/IMPLEMENTATION_PLAN.md)
 
 ## Implemented scope
 
@@ -96,10 +106,11 @@ python -m pytest -q
 ```
 
 The hosted test workflow pins the external SET checker and CIW inspector.
-**Notations Engineering Terminal** is the current workbench title; `ciw` and
-`STFE_CIW_REPO` retain their existing runtime/configuration identities. CIW owns
-any composed replay session. An accepted exchange projection alone does not
-prove source authenticity, numerical execution, physical validity or ESM admission.
+**Notations Systems Terminal** is the workbench title; `ciw` and
+`STFE_CIW_REPO` retain their existing runtime/configuration identities. The older
+checkout title in the example remains a path placeholder, not a new dependency.
+CIW owns any composed replay session. An accepted exchange projection alone does
+not prove source authenticity, numerical execution, physical validity or ESM admission.
 
 ## Stack responsibility
 
@@ -107,14 +118,22 @@ prove source authenticity, numerical execution, physical validity or ESM admissi
 | --- | --- |
 | PPDA / RCI | Source capture, retained observation bytes, lineage and calibration claims |
 | STFE | Declared window mean and propagated feature uncertainty |
-| [Geometric State Inference Engine](https://github.com/atomtrapping/Notations-State-Inference-Engine) | Separate state estimation and fusion |
+| [State Inference Engine](https://github.com/atomtrapping/Notations-State-Inference-Engine) | Separate state estimation and fusion |
 | GTE / CBSR | Geometry / declared-constraint reconciliation |
 | SET | Exchange eligibility and separately implemented evaluation checks |
-| [Notations Engineering Terminal (CIW)](https://github.com/atomtrapping/Notations-Systems-Terminal) / SCR | Replay composition / declared execution records |
+| [Notations Systems Terminal (CIW)](https://github.com/atomtrapping/Notations-Systems-Terminal) / SCR | Replay composition / declared execution records |
 | ESM | Governed evidence admission and release |
 
 The three geometry scaffolds are not dependencies. Public code contains reusable operations, contracts and synthetic fixtures; customer data, calibration profiles, deployment policy and internal planning do not belong here.
 
+## Research profile
+
+**Question:** what does a feature calculation need to retain so that downstream use respects time, uncertainty and source identity? The bounded mean offers a small, explicit specimen before broader filtering or spectral work is added.
+
+Test known versus unknown covariance, cross-correlation, causal cutoffs, malformed grids and reference agreement. A feature is not automatically a sufficient statistic for every later question; evaluate reductions against a declared task. Performance measurements should include validation, serialization and transfer, not only arithmetic.
+
+The programme can later compare qualified Python/Julia/Rust/C++ or CUDA providers without equating language choice with precision or acceleration. This README installs no such providers or automatic telemetry. [Historical research protocol](https://github.com/atomtrapping/Notations-Systems-Terminal/blob/b41b84922d4963a9206202029afd1e78b9451f9c/RESEARCH_PROGRAMME.md).
+
 ## Identity and license
 
-Historical repository names were `Telemetric-State-Stream-Filter` and `Stream-State-Telemetry-Filter`; renaming does not mint observation or execution identities. Current material is distributed under [MPL-2.0](LICENSE). Earlier revisions distributed under AGPL-3.0 retain their original terms.
+The current repository is `Notations-Signal-Processing-RunTime`. Historical names include `Streaming-Telemetry-Feature-Extraction`, `Telemetric-State-Stream-Filter` and `Stream-State-Telemetry-Filter`; renaming does not mint observation or execution identities. Current material is distributed under [MPL-2.0](LICENSE). Earlier revisions distributed under AGPL-3.0 retain their original terms. This documentation changes no implementation, dependencies, tests or release status and reports no new qualification.
