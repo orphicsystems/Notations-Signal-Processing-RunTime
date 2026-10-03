@@ -6,15 +6,17 @@ Part of Notation Systems Inc's computational instrumentation and evidence infras
 
 ## Organization
 
-**Notation Systems Inc** is the parent organization.
+**Notation Systems Inc** is the parent organization: a scientific computing and systems engineering company developing computational instruments, software and interactive environments for understanding and building physical and virtual systems.
+
+The company's development direction connects measurement, state estimation and sensor fusion, scientific modelling, simulation and execution, from materials and machines to interactive worlds.
 
 | Division | Focus |
 | --- | --- |
-| **Notations Gaming** | Games, graphics and interactive worlds. |
-| **Notations Manufacturing** | Industrial design, materials and manufacturing systems. |
-| **Notations Laboratories** | Research, scientific computing, simulation and experimental validation. |
+| **Notations Gaming** | Games, graphics, world building, interactive environments and gameplay simulation. |
+| **Notations Manufacturing** | Design, machinery integration, process development, fabrication and production systems. |
+| **Notations Laboratories** | Research and experimental validation in scientific computing, measurement, physics and chemistry modelling, materials and simulation. |
 
-This repository contributes streaming signal and telemetry feature extraction to **Notations Laboratories**, supporting measurement and machine integration across the divisions.
+**Repository role:** Streaming Telemetry Feature Extraction contributes a bounded scalar window mean with source, causal support and full covariance retention to **Notations Laboratories**. It supplies one measurement processing step for broader state estimation and sensor fusion development; live acquisition and additional signal processing engines remain separate work.
 
 ## Implemented scope
 
